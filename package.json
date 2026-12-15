@@ -1,0 +1,37 @@
+{
+  "name": "qube",
+  "version": "1.0.0",
+  "description": "Qube - Road Transport & Logistics: PWA para conductores, empresas y clientes de transporte",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js",
+    "dev": "node --watch --env-file-if-exists=.env src/index.js",
+    "lint": "eslint ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Marianaquibed/qube.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Marianaquibed/qube/issues"
+  },
+  "homepage": "https://github.com/Marianaquibed/qube#readme",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "helmet": "^9.0.0",
+    "mysql2": "^3.27.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0"
+  },
+  "private": "true"
+}
