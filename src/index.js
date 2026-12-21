@@ -2,7 +2,7 @@ import app from "./app.js";
 import { env } from "./config/env.js";
 import { pool } from "./config/db.js";
 
-const server = app.listen(env.port, () => {
+const server = app.listen(env.port, "0.0.0.0", () => {
   console.log(`Qube escuchando en el puerto ${env.port}`);
 });
 
