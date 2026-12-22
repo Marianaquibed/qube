@@ -6,7 +6,8 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node src/index.js",
     "dev": "node --watch --env-file-if-exists=.env src/index.js",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "db:migrate": "node --env-file-if-exists=.env src/db/migrate.js"
   },
   "repository": {
     "type": "git",
